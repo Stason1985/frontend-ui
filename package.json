@@ -1,0 +1,43 @@
+{
+  "name": "@szhmi/frontend-ui-spru",
+  "version": "0.1.0",
+  "description": "Static HTML/CSS review without a browser: accessibility, contrast, responsiveness, semantics.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "frontend",
+    "accessibility",
+    "a11y",
+    "html",
+    "css",
+    "ui",
+    "доступность",
+    "mcp",
+    "agent-skills",
+    "offline",
+    "russian"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/frontend-ui/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/frontend-ui.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "frontend-ui-spru": "skills/frontend-ui/scripts/frontend_ui.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/frontend-ui"
+}
